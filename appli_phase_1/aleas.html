@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Aléas climatiques</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Les aléas climatiques</h1>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="aleas.html">Aléas</a> |
+        <a href="causes.html">Causes</a> |
+        <a href="impacts.html">Impacts</a> |
+        <a href="interactions.html">Interactions</a> |
+        <a href="ressources.html">Ressources</a>
+    </nav>
+</header>
+
+<main>
+
+    <h2>Les aléas climatiques</h2>
+
+    <table class="tableau-images">
+
+        <tr>
+            <td colspan="4" style="text-align: left;">
+                <p class="grand-texte">
+                    Ci-après, découvrez les aléas climatiques les plus courants.
+                    Cliquez sur une image pour voir une fenêtre présentant chaque aléa climatique.
+                </p>
+            </td>
+        </tr>
+
+
+        <!-- ================= LIGNE 1 ================= -->
+
+        <tr>
+
+            <!-- CANICULE -->
+            <td>
+                <img src="images/vignettes_de_8cm/canicule.jpg"
+                     alt="Canicule"
+                     width="120"
+                     class="image-popup"
+                     onclick="ouvrirPopup('popup-canicule')">
+            </td>
+
+            <td>CANICULES</td>
+
+
+            <!-- INCENDIES -->
+            <td>
+                <img src="images/vignettes_de_8cm/feu_foret.jpg"
+                     alt="Feu de forêt"
+                     width="120"
+                     class="image-popup"
+                     onclick="ouvrirPopup('popup-incendie')">
+            </td>
+
+            <td>INCENDIES / FEUX DE FORET</td>
+
+        </tr>
+
+
+        <!-- ================= LIGNE 2 ================= -->
+
+        <tr>
+
+            <!-- GEL -->
+            <td>
+                <img src="images/vignettes_de_8cm/gel.jpg"
+                     alt="Gel intense"
+                     width="120"
+                     class="image-popup"
+                     onclick="ouvrirPopup('popup-gel')">
+            </td>
+
+            <td>GEL INTENSE</td>
+
+
+            <!-- GLISSEMENTS -->
+            <td>
+                <img src="images/vignettes_de_8cm/glissementterrain.jpg"
+                     alt="Glissement de terrain"
+                     width="120"
+                     class="image-popup"
+                     onclick="ouvrirPopup('popup-glissement')">
+            </td>
+
+            <td>GLISSEMENTS DE TERRAIN</td>
+
+        </tr>
+
+
+        <!-- ================= LIGNE 3 ================= -->
+
+        <tr>
+
+            <!-- GRELE -->
+            <td>
+                <img src="images/vignettes_de_8cm/grele.jpg"
+                     alt="Grêle"
+                     width="120"
+                     class="image-popup"
+                     onclick="ouvrirPopup('popup-grele')">
+            </td>
+
+            <td>GRELE</td>
+
+
+            <!-- INONDATIONS -->
+            <td>
+                <img src="images/vignettes_de_8cm/innondations.jpg"
+                     alt="Inondations"
+                     width="120"
+                     class="image-popup"
+                     onclick="ouvrirPopup('popup-inondation')">
+            </td>
+
+            <td>INONDATIONS</td>
+
+        </tr>
+
+
+        <!-- ================= LIGNE 4 ================= -->
+
+        <tr>
+
+            <!-- ORAGES -->
+            <td>
+                <img src="images/vignettes_de_8cm/orage.jpg"
+                     alt="Orage"
+                     width="120"
+                     class="image-popup"
+                     onclick="ouvrirPopup('popup-orage')">
+            </td>
+
+            <td>ORAGES IMPORTANTS</td>
+
+
+            <!-- ARGILE -->
+            <td>
+                <img src="images/vignettes_de_8cm/retrait_argile.jpg"
+                     alt="Retrait argileux"
+                     width="120"
+                     class="image-popup"
+                     onclick="ouvrirPopup('popup-argile')">
+            </td>
+
+            <td>RETRAITS ARGILEUX</td>
+
+        </tr>
+
+
+        <!-- ================= LIGNE 5 ================= -->
+
+        <tr>
+
+            <!-- SECHERESSE -->
+            <td>
+                <img src="images/vignettes_de_8cm/sechresse1.jpg"
+                     alt="Sécheresse"
+                     width="120"
+                     class="image-popup"
+                     onclick="ouvrirPopup('popup-secheresse')">
+            </td>
+
+            <td>SECHERESSES</td>
+
+
+            <!-- TEMPETE -->
+            <td>
+                <img src="images/vignettes_de_8cm/tempete.jpg"
+                     alt="Tempête"
+                     width="120"
+                     class="image-popup"
+                     onclick="ouvrirPopup('popup-tempete')">
+            </td>
+
+            <td>TEMPETES / VENTS VIOLENTS</td>
+
+        </tr>
+
+    </table>
+
+</main>
+
+
+<!-- ================================================= -->
+<!--                    POP-UPS                         -->
+<!-- ================================================= -->
+
+
+<!-- POP-UP CANICULE -->
+
+<div id="popup-canicule" class="popup">
+
+    <div class="popup-contenu">
+
+        <span class="fermer"
+              onclick="fermerPopup('popup-canicule')">✖</span>
+
+        <h2>La canicule</h2>
+
+        <p>
+            Une canicule est une période de fortes chaleurs qui se prolonge
+            pendant plusieurs jours. Elle peut avoir des conséquences
+            importantes sur la pratique sportive, notamment en augmentant
+            les risques de déshydratation, de malaise et de coup de chaleur.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- POP-UP INCENDIES -->
+
+<div id="popup-incendie" class="popup">
+
+    <div class="popup-contenu">
+
+        <span class="fermer"
+              onclick="fermerPopup('popup-incendie')">✖</span>
+
+        <h2>Les incendies et feux de forêt</h2>
+
+        <p>
+            Les périodes de chaleur et de sécheresse augmentent le risque
+            d'incendies et de feux de forêt. Les activités sportives
+            pratiquées en milieu naturel peuvent être interdites ou
+            fortement limitées pendant ces périodes.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- POP-UP GEL -->
+
+<div id="popup-gel" class="popup">
+
+    <div class="popup-contenu">
+
+        <span class="fermer"
+              onclick="fermerPopup('popup-gel')">✖</span>
+
+        <h2>Le gel intense</h2>
+
+        <p>
+            Le gel correspond à des températures inférieures ou égales à
+            0 °C. Il peut rendre les terrains sportifs glissants ou
+            impraticables et augmenter les risques de chute et de blessure.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- POP-UP GLISSEMENTS -->
+
+<div id="popup-glissement" class="popup">
+
+    <div class="popup-contenu">
+
+        <span class="fermer"
+              onclick="fermerPopup('popup-glissement')">✖</span>
+
+        <h2>Les glissements de terrain</h2>
+
+        <p>
+            Les fortes pluies peuvent fragiliser les sols et provoquer des
+            glissements de terrain. Les chemins, routes et équipements
+            sportifs peuvent être endommagés ou devenir dangereux.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- POP-UP GRELE -->
+
+<div id="popup-grele" class="popup">
+
+    <div class="popup-contenu">
+
+        <span class="fermer"
+              onclick="fermerPopup('popup-grele')">✖</span>
+
+        <h2>La grêle</h2>
+
+        <p>
+            La grêle est constituée de morceaux de glace produits dans
+            certains nuages orageux. Une forte chute de grêle peut provoquer
+            des blessures et endommager les installations sportives.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- POP-UP INONDATIONS -->
+
+<div id="popup-inondation" class="popup">
+
+    <div class="popup-contenu">
+
+        <span class="fermer"
+              onclick="fermerPopup('popup-inondation')">✖</span>
+
+        <h2>Les inondations</h2>
+
+        <p>
+            Une inondation correspond à la submersion temporaire d'une zone
+            habituellement hors de l'eau. Elle peut rendre les terrains
+            sportifs impraticables et entraîner l'annulation d'activités
+            et de compétitions.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- POP-UP ORAGES -->
+
+<div id="popup-orage" class="popup">
+
+    <div class="popup-contenu">
+
+        <span class="fermer"
+              onclick="fermerPopup('popup-orage')">✖</span>
+
+        <h2>Les orages importants</h2>
+
+        <p>
+            Les orages peuvent être accompagnés de fortes pluies, de grêle,
+            de vents violents et de foudre. La pratique sportive en plein
+            air doit être interrompue en cas de risque lié à la foudre.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- POP-UP RETRAITS ARGILEUX -->
+
+<div id="popup-argile" class="popup">
+
+    <div class="popup-contenu">
+
+        <span class="fermer"
+              onclick="fermerPopup('popup-argile')">✖</span>
+
+        <h2>Les retraits et gonflements des argiles</h2>
+
+        <p>
+            Les sols argileux peuvent se rétracter pendant les périodes
+            de sécheresse puis gonfler lorsqu'ils se réhumidifient.
+            Ces mouvements peuvent provoquer des fissures et des dommages
+            aux bâtiments et aux infrastructures sportives.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- POP-UP SECHERESSE -->
+
+<div id="popup-secheresse" class="popup">
+
+    <div class="popup-contenu">
+
+        <span class="fermer"
+              onclick="fermerPopup('popup-secheresse')">✖</span>
+
+        <h2>La sécheresse</h2>
+
+        <p>
+            La sécheresse correspond à une période durant laquelle les
+            précipitations sont insuffisantes par rapport aux besoins.
+            Elle peut entraîner des restrictions d'eau et dégrader les
+            terrains sportifs, notamment les pelouses.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- POP-UP TEMPETES -->
+
+<div id="popup-tempete" class="popup">
+
+    <div class="popup-contenu">
+
+        <span class="fermer"
+              onclick="fermerPopup('popup-tempete')">✖</span>
+
+        <h2>Les tempêtes et vents violents</h2>
+
+        <p>
+            Les tempêtes et les vents violents peuvent provoquer des chutes
+            d'arbres, des dégâts matériels et rendre dangereuses les
+            activités sportives en extérieur. Les manifestations peuvent
+            alors être reportées ou annulées.
+        </p>
+
+    </div>
+
+</div>
+
+
+<footer>
+    © 2026 - Le Sport et le Climat - DRAJES CVL / A Botheroyd
+</footer>
+
+
+<!-- ================================================= -->
+<!--                 JAVASCRIPT                        -->
+<!-- ================================================= -->
+
+<script>
+
+function ouvrirPopup(id) {
+    document.getElementById(id).style.display = "block";
+}
+
+function fermerPopup(id) {
+    document.getElementById(id).style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
+
+   
+
+
